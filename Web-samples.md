@@ -21,7 +21,9 @@ The folder structure for an app is:
 ## Run immersive HoloJS apps from the web 
 So far, HoloJS samples were packaged with a native app. This samples website shows how to run arbitrary HoloJS scripts from the web, without the need for packaging scripts with the native app.
 
-Using the provided viewer app, immersive HoloJS apps can be launched directly from the browser. The viewer app registers the web-ar protocol. When 'a web-ar://' link is navigated in the browser, the viewer app is activated then loads and executes the navigated app.
+Using the provided viewer app, immersive HoloJS apps can be launched directly from the browser. The viewer app registers the web-ar protocol. When 'a web-ar://' link is navigated in the browser the viewer app is activated, then loads and executes the navigated app.
 
-A native HoloJS host app can load web scripts directly by referencing a JSON file by its fully qualified URL: http://<host>/<path>/<app>.json. All resources required to run the app can be hosted on the web.
+A native HoloJS host app can load web scripts directly by referencing a JSON file by its fully qualified URL. ll resources required to run the app can be hosted on the web. For example, the PhotoSphere sample can be run directly from the web using this line of code:
+
+`auto holoJsAppView = ref new HoloJsAppView(ref new String(L"http://holojs.azurewebsites.net/samples/photosphere/photosphere.json"));`
 
