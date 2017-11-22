@@ -34,7 +34,30 @@ Enabled when HoloJS runs on the HoloLens. The script is responsible for stereo r
 Mouse and keyboard input are available on the canvas element using the standard addEventListener and removeEventListener methods.
 
 ### Spatial input
-Spatial input is available through the standard [add/remove]EventListener:  
-`canvas.addEventListener("spatial_input_type", onSpatialSourcePress);`  
-Spatial input type can be one of the following:
-`sourcepress, sourcerelease, sourcelost, sourcedetected, sourceupdate `
+Spatial input is available through the standard addEventListener and removeEventListener:  
+`canvas.addEventListener("sourcepress", onSpatialSourcePress);`  
+Fires on spatial input source press.  
+
+`canvas.addEventListener("sourcerelease", onSpatialSourcePress);`  
+Fires on spatial input source release.  
+
+`canvas.addEventListener("sourcedetected", onSpatialSourcePress);`  
+Fires when a spatial input source is detected (e.g. hand is detected).  
+
+`canvas.addEventListener("sourceupdate ", onSpatialSourcePress);`  
+Fires when a spatial input source change is detected (e.g. position changed).
+
+The spatial input message contains the following fields:  
+`x, y,z`  
+The coordinates where input was detected
+
+`isPressed`  
+Whether the source of input is in the pressed state or not.
+
+### Spatial mapping
+Spatial mapping data can be requested through addEventListener as well:  
+`window.addEventListener("spatialmapping", onSurfaceAvailable);`  
+
+Optionally, spatial mapping options can be set prior to the call:  
+`window.spatialMappingOptions = { scanExtentMeters: { x: 5, y: 5, z: 3 }, trianglesPerCubicMeter: 100 };`  
+The extent controls the volume to scan while trianglesPerCubMeter controls the LOD of the returned mesh. Avoid using too large of a volume or very high LODs as the size of returned data can be very large.
