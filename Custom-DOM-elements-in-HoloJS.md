@@ -2,7 +2,7 @@
 To detect when running in HoloJS, check for the presence of the global "holographic" object:  
 `isHoloJs = (typeof holographic !== 'undefined');`
 
-When HoloJS is detected, rendering to the screen is done through a canvas:  
+When HoloJS is detected, rendering to the screen/headset is done through the holographic canvas:  
 `let canvas = document.createElement('exp-holo-canvas');`  
 
 A WebGL context can be created on this canvas; everything rendered to the WebGL context will be displayed on the app's window on desktop or as immersive content on the HoloLens.
