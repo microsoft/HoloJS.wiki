@@ -61,3 +61,12 @@ Spatial mapping data can be requested through addEventListener as well:
 Optionally, spatial mapping options can be set prior to the call:  
 `window.spatialMappingOptions = { scanExtentMeters: { x: 5, y: 5, z: 3 }, trianglesPerCubicMeter: 100 };`  
 The extent controls the volume to scan while trianglesPerCubMeter controls the LOD of the returned mesh. Avoid using too large of a volume or very high LODs as the size of returned data can be very large.
+
+### Speech recognition
+Speech recognition is supported for voice commands. To add voice commands and get notifications when they are spoken use this snipped of script:  
+
+`window.voiceCommands = ["start", "stop"];`  
+`window.addEventListener("voicecommand", onVoice);`  
+`function onVoice(e) { console.log("Voice command: " + e.command + "; confidence: " + e.confidence); }`  
+
+Voice commands don't have to be dictionary words and you can use any number of commands. The list of commands can be changed on the fly; there is no need to remove/re-add the event listener. For performance purposes, remove the event listener when speech recognition is no longer needed.
