@@ -11,6 +11,7 @@ To this end, develop/next brings **support for Win32 apps and Windows Mixed Real
 * Improved WebAudio support based on up-to-date LabSound
 * Improved WebGL support based on up-to-date Google ANGLE
 * Improved XmlHttpRequest and Image interfaces
+* More efficient spatial mapping, with continuous updates from the surface observer
 * Script debugging in Win32 hosts through Visual Studio Code. [More details](http://holojs.azurewebsites.net/help/win32-apps.html)
 * Formalize the HoloJs app structure (xrs) and addition of a single file package format for HoloJs apps (xrsx), to simplify sharing. [More details](http://holojs.azurewebsites.net/help/holojs-app.html)
 * A HoloJs app editor and viewer (Spin Make) that is used together with Visual Studio Code for creating and debugging script apps without the need for Visual Studio or compiling code. [More details](http://holojs.azurewebsites.net/help/spin-make.html)
@@ -20,4 +21,4 @@ To this end, develop/next brings **support for Win32 apps and Windows Mixed Real
 ### Breaking changes
 * The stub **DOM implementation has been removed**. The reason for the removal is the performance overhead of having a DOM implementation in JavaScript and being very tedious to modify and extend.
 
-* **Temporary only:** Spatial mapping, spatial anchors and voice commands have not been ported to develop/next yet.
+* **Temporary only:** Spatial anchors and voice commands have not been ported to develop/next yet.
