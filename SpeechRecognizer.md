@@ -12,11 +12,11 @@ Starts recognizing the keywords enabled with setKeywords. If no keywords were sp
 
 * **stop()**
 
-Stops speech recognition. The list of keywords is retained.
+Stops speech recognition. The list of keywords is retained. Script must wait for the onstop event to fire before calling start again.
 
 * **setKeywords(keywords)**
 
-Sets which keywords to match during voice recognition. The keywords parameter is an array of strings. Must be called before start to have an effect.
+Sets which keywords to match during voice recognition. The keywords parameter is an array of strings. Must be called before start to have an effect. To clear keywords, call this method with an empty array.
 ```
 var speechRecognizer= new SpeechRecognizer();
 speechRecognizer.setKeywords(["start"]);
