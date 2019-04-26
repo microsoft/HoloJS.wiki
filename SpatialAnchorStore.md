@@ -1,4 +1,4 @@
-The spatial anchor store is used to persist anchors between app sessions. This allows persisting object placements in a scene between invocations of the app.
+The spatial anchor store is used to persist [spatial anchors](https://github.com/Microsoft/HoloJS/wiki/SpatialAnchor) between app sessions. This allows persisting object placements in a scene between invocations of the app.
 
 ***
 ### Methods
@@ -17,17 +17,17 @@ Asynchronous initialization method. Must be called before requesting any operati
 
 * **enumerate()**
 
-Enumerates all persisted anchors in the store. Returns an array of SpatialAnchor objects.
+Enumerates all persisted anchors in the store. Returns an array of [SpatialAnchor](https://github.com/Microsoft/HoloJS/wiki/SpatialAnchor) objects.
 
-* **open(anchorName)**
+* **open(anchorName : string)**
 
 Opens the anchor by the specified name. If an anchor with the requested name does not exist, returns null.
 
-* **save(anchor, anchorName)**
+* **save(anchor : [SpatialAnchor](https://github.com/Microsoft/HoloJS/wiki/SpatialAnchor), anchorName : string)**
 
 Saves an anchor using the specified anchor name. If an anchor by this name already exists, it will be overwritten.
 
-* **delete(anchorOrAnchorName)**
+* **delete(anchorOrAnchorName : [SpatialAnchor](https://github.com/Microsoft/HoloJS/wiki/SpatialAnchor) or string)**
 
 Deletes the specified anchor. The argument can be the name of an anchor or a SpatialAnchor object.
 
