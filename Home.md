@@ -6,4 +6,4 @@ For help on embedding HoloJs in a UWP app, [please read this article](http://hol
 
 A short description of the HoloJs app format is available at [http://holojs.azurewebsites.net/help/holojs-app.html](http://holojs.azurewebsites.net/help/holojs-app.html)
 
-To quickly prototype AR and VR experiences without Visual Studio or compiling code, [please read the article on HoloJs's Spin](http://holojs.azurewebsites.net/help/spin-make.html)
+To quickly prototype AR and VR experiences without Visual Studio or compiling code, [please read the article on HoloJs Spin](http://holojs.azurewebsites.net/help/spin-make.html)
