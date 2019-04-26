@@ -20,5 +20,4 @@ To this end, develop/next brings **support for Win32 apps and Windows Mixed Real
 
 ### Breaking changes
 * The stub **DOM implementation has been removed**. The reason for the removal is the performance overhead of having a DOM implementation in JavaScript and being very tedious to modify and extend.
-
-* **Temporary only:** Spatial anchors have not been ported to develop/next yet.
+* Spatial anchor export and import has been removed. The underlying Windows APIs are unreliable and have deprecated
