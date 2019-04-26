@@ -36,6 +36,12 @@ Returns an object with the relative position and orientation (quaternion)
 Static method. Use to check if the current platform support spatial anchors. Spatial anchors are implemented for Windows Mixed Reality and HoloLens and are not available for Windows desktop.
 
 ***
+### Properties
+* **name**
+
+The name of the anchor. Only defined if the anchor was persisted in the anchor store.
+
+***
 ### Example
 ```
 if (SpatialAnchor.areAvailable()) {
