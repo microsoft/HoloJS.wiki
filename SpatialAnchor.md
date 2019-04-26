@@ -1,4 +1,4 @@
-A spatial anchor represents a point in the world. Anchors can be created relative to the current world origin or relative to other anchors. Spatial anchors can labeled and persisted across sessions using the SpatialAnchorStore.
+A spatial anchor represents a point in the world. Anchors can be created relative to the current world origin or relative to other anchors. Spatial anchors can labeled and persisted across sessions using the [SpatialAnchorStore](https://github.com/Microsoft/HoloJS/wiki/SpatialAnchorStore).
 
 ***
 ### Methods
