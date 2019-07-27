@@ -12,11 +12,11 @@ HoloJs V0 is still available as an [archived branch](https://github.com/Microsof
 * Improved WebGL support based on up-to-date Google ANGLE
 * Improved XmlHttpRequest and Image interfaces
 * More efficient [spatial mapping](https://github.com/Microsoft/HoloJS/wiki/SpatialMapper), with continuous updates from the surface observer
-* Script debugging in Win32 hosts through Visual Studio Code. [More details](http://holojs.azurewebsites.net/help/win32-apps.html)
-* Formalize the HoloJs app structure (xrs) and addition of a single file package format for HoloJs apps (xrsx), to simplify sharing. [More details](http://holojs.azurewebsites.net/help/holojs-app.html)
-* A HoloJs app editor and viewer (Spin Make) that is used together with Visual Studio Code for creating and debugging script apps without the need for Visual Studio or compiling code. [More details](http://holojs.azurewebsites.net/help/spin-make.html)
+* Script debugging in Win32 hosts through Visual Studio Code. [More details](https://microsoft.github.io/HoloJS/win32-apps.html)
+* Formalize the HoloJs app structure (xrs) and addition of a single file package format for HoloJs apps (xrsx), to simplify sharing. [More details](https://microsoft.github.io/HoloJS/holojs-app.html)
+* A HoloJs app editor and viewer (Spin Make) that is used together with Visual Studio Code for creating and debugging script apps without the need for Visual Studio or compiling code. [More details](https://microsoft.github.io/HoloJS/spin-make.html)
 * An app - Spin View - for running HoloJs apps on desktop and HoloLens. [Available in the Microsoft Store](https://www.microsoft.com/store/apps/9NXBC7673V0S)
-* [Better samples](http://holojs.azurewebsites.net/help/app-samples.html)
+* [Better samples](https://microsoft.github.io/HoloJS/app-samples.html)
 
 ### Breaking changes from V0
 * The stub **DOM implementation has been removed**. The reason for the removal is the performance overhead of having a DOM implementation in JavaScript and being very tedious to modify and extend.
